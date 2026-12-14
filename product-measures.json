@@ -15,6 +15,11 @@
   "LARGO": "5 cm",
   "PECHO": "45 cm"
  },
+ "camiseta-adidas-vintage-roja-logo-grande": {
+  "CINTURA": "49 cm",
+  "LARGO": "67 cm",
+  "PECHO": "47 cm"
+ },
  "camiseta-hugo-boss-azul-marino": {
   "CINTURA": "53 cm",
   "LARGO": "67 cm"
@@ -52,30 +57,39 @@
   "LARGO": "61 cm",
   "PECHO": "45 cm"
  },
- "chaqueta-adidas-azul-marino-con-detalles-rojos-talla-m": {
+ "chaleco-nike-vintage-negro-con-cremallera-y-logo-bordado-l": {
+  "CINTURA": "58 cm",
+  "LARGO": "64 cm",
+  "PECHO": "58 cm"
+ },
+ "champion-anorak-vintage-negro-cortavientos-con-capucha": {
   "CINTURA": "52 cm",
-  "LARGO": "60 cm",
-  "PECHO": "54 cm"
+  "LARGO": "65 cm",
+  "PECHO": "55 cm"
+ },
+ "chandal-adidas-vintage-negro-con-tres-rayas-blancas": {
+  "CINTURA": "36 cm",
+  "LARGO": "99 cm"
+ },
+ "chaqueta-adidas-azul-marino-con-capucha-y-tres-bandas-talla-l": {
+  "CINTURA": "62 cm",
+  "LARGO": "56 cm",
+  "PECHO": "62 cm"
  },
  "chaqueta-adidas-infantil-gris-con-capucha-y-3-bandas": {
   "HOMBROS": "39 cm",
   "LARGO": "56 cm",
   "PECHO": "44 cm"
  },
- "chaqueta-bomber-negra-satinada-con-parche-bordado-estilo-college": {
-  "CINTURA": "46 cm",
-  "LARGO": "70 cm",
-  "PECHO": "63 cm"
+ "chaqueta-adidas-vintage-azul-marino-capucha-chippewas-talla-m": {
+  "CINTURA": "50 cm",
+  "LARGO": "60 cm",
+  "PECHO": "48 cm"
  },
  "chaqueta-bomber-old-navy-color-crema-talla-xs": {
   "CINTURA": "36 cm",
   "LARGO": "56 cm",
   "PECHO": "51 cm"
- },
- "chaqueta-bomber-roja-satinada-con-bordado-frontal-estilo-college": {
-  "CINTURA": "40 cm",
-  "LARGO": "70 cm",
-  "PECHO": "67 cm"
  },
  "chaqueta-bomber-roja-satinada-estilo-universitario-talla-l": {
   "CINTURA": "42 cm",
@@ -102,6 +116,11 @@
   "HOMBROS": "57 cm",
   "LARGO": "65 cm",
   "PECHO": "66 cm"
+ },
+ "chaqueta-deportiva-russell-athletic-gris-con-rayas-blancas-talla-l": {
+  "CINTURA": "63 cm",
+  "LARGO": "69 cm",
+  "PECHO": "63 cm"
  },
  "chaqueta-eddie-bauer-vintage-azul-petroleo-con-capucha": {
   "CINTURA": "62 cm",
@@ -148,31 +167,75 @@
   "LARGO": "62 cm",
   "PECHO": "58 cm"
  },
- "chaqueta-nike-acg-vintage-gris-y-azul-marino-con-capucha": {
-  "CINTURA": "50 cm",
-  "LARGO": "60 cm",
-  "PECHO": "55 cm"
+ "chaqueta-london-fog-vintage-estampado-geometrico-blanco-y-negro": {
+  "CINTURA": "59 cm",
+  "LARGO": "66 cm",
+  "PECHO": "59 cm"
+ },
+ "chaqueta-nike-vintage-azul-marino-capucha-butler-soccer-talla-m": {
+  "CINTURA": "53 cm",
+  "LARGO": "70 cm",
+  "PECHO": "57 cm"
+ },
+ "chaqueta-nike-vintage-negra-con-capucha-talla-xl": {
+  "CINTURA": "57 cm",
+  "LARGO": "62 cm",
+  "PECHO": "60 cm"
  },
  "chaqueta-old-navy-negra-con-bolsillos-de-solapa": {
   "CINTURA": "48 cm",
   "LARGO": "64 cm",
   "PECHO": "48 cm"
  },
+ "chaqueta-reebok-blanca-y-negra-con-franjas-talla-xs": {
+  "CINTURA": "50 cm",
+  "LARGO": "58 cm",
+  "PECHO": "50 cm"
+ },
  "chaqueta-robbie-s-bramalea-blues-azul-y-amarilla-talla-l": {
   "CINTURA": "36 cm",
   "LARGO": "64 cm",
   "PECHO": "53 cm"
+ },
+ "chaqueta-russell-athletic-vintage-azul-marino-xl": {
+  "CINTURA": "65 cm",
+  "LARGO": "68 cm",
+  "PECHO": "64 cm"
+ },
+ "chaqueta-russell-athletic-vintage-negra-media-cremallera-escudo-catholic-league": {
+  "CINTURA": "62 cm",
+  "LARGO": "67 cm",
+  "PECHO": "66 cm"
  },
  "chaqueta-st-joseph-council-granate-estilo-universitario-talla-xl": {
   "CINTURA": "52 cm",
   "LARGO": "68 cm",
   "PECHO": "64 cm"
  },
+ "chubasquero-adidas-negro-talla-s": {
+  "CINTURA": "44 cm",
+  "LARGO": "72 cm",
+  "PECHO": "57 cm"
+ },
+ "chubasquero-champion-negro-talla-xl": {
+  "CINTURA": "63 cm",
+  "LARGO": "68 cm",
+  "PECHO": "60 cm"
+ },
+ "cogi-vaqueros-vintage-anchos-marron-oscuro": {
+  "CINTURA": "34 cm",
+  "LARGO": "95 cm"
+ },
  "cortavientos-adidas-azul-marino-franja-amarilla-talla-l": {
   "CINTURA": "50 cm",
   "HOMBROS": "58 cm",
   "LARGO": "64 cm",
   "PECHO": "58 cm"
+ },
+ "cortavientos-adidas-equipment-granate-tres-rayas": {
+  "CINTURA": "58 cm",
+  "LARGO": "72 cm",
+  "PECHO": "65 cm"
  },
  "cortavientos-adidas-vintage-azul-marino-con-capucha-talla-l": {
   "LARGO": "62 cm",
@@ -193,24 +256,58 @@
   "LARGO": "68 cm",
   "PECHO": "55 cm"
  },
+ "cortavientos-champion-c9-negro-con-bolsillo-en-el-pecho": {
+  "CINTURA": "55 cm",
+  "LARGO": "69 cm",
+  "PECHO": "60 cm"
+ },
+ "cortavientos-eddie-bauer-rojo-con-cuello-azul-marino-talla-l": {
+  "CINTURA": "60 cm",
+  "LARGO": "65 cm",
+  "PECHO": "63 cm"
+ },
  "cortavientos-errea-pavia-azul-marino-y-blanco-talla-l": {
   "CINTURA": "41 cm",
   "LARGO": "65 cm",
   "PECHO": "50 cm"
+ },
+ "cortavientos-g-star-vintage-verde-y-blanco-xxl": {
+  "CINTURA": "52 cm",
+  "LARGO": "65 cm",
+  "PECHO": "61 cm"
+ },
+ "cortavientos-gap-body-vintage-gris-con-capucha-l": {
+  "CINTURA": "56 cm",
+  "LARGO": "66 cm",
+  "PECHO": "54 cm"
+ },
+ "cortavientos-gris-y-negro-vintage-con-capucha-talla-m": {
+  "LARGO": "52 cm",
+  "PECHO": "53 cm"
  },
  "cortavientos-lotto-azul-marino-rojo-y-blanco-talla-xl": {
   "CINTURA": "50 cm",
   "LARGO": "66 cm",
   "PECHO": "60 cm"
  },
- "cortavientos-nike-negro-y-gris-con-rayas-reflectantes-talla-l": {
-  "CINTURA": "65 cm",
-  "LARGO": "70 cm",
-  "PECHO": "68 cm"
+ "cortavientos-new-balance-azul-con-detalles-reflectantes": {
+  "CINTURA": "47 cm",
+  "LARGO": "54 cm",
+  "PECHO": "45 cm"
  },
  "cortavientos-old-navy-negro-con-cremalleras-blancas": {
   "CINTURA": "59 cm",
   "LARGO": "70 cm",
+  "PECHO": "62 cm"
+ },
+ "cortavientos-old-navy-vintage-verde-oliva-cuello-alto-m": {
+  "CINTURA": "51 cm",
+  "LARGO": "62 cm",
+  "PECHO": "55 cm"
+ },
+ "cortavientos-retro-color-block-turquesa-morado-rosa-y-negro": {
+  "CINTURA": "53 cm",
+  "LARGO": "65 cm",
   "PECHO": "62 cm"
  },
  "cortavientos-starter-gris-oscuro-y-naranja-con-capucha-talla-3xl": {
@@ -223,10 +320,55 @@
   "LARGO": "67 cm",
   "PECHO": "61 cm"
  },
+ "cortavientos-starter-vintage-negro-con-reflectantes-talla-xl": {
+  "LARGO": "63 cm",
+  "PECHO": "61 cm"
+ },
+ "cortavientos-superdry-active-sport-azul-bicolor-con-capucha": {
+  "CINTURA": "49 cm",
+  "PECHO": "54 cm"
+ },
+ "cortavientos-tommy-hilfiger-blanco-con-capucha-y-punos-azul-marino": {
+  "LARGO": "67 cm",
+  "PECHO": "58 cm"
+ },
+ "cortavientos-topgolf-las-vegas-vintage-negro-con-cremallera": {
+  "LARGO": "52 cm",
+  "PECHO": "57 cm"
+ },
+ "cortavientos-under-armour-vintage-gris-manga-corta-talla-xl": {
+  "CINTURA": "65 cm",
+  "LARGO": "75 cm",
+  "PECHO": "65 cm"
+ },
+ "cortavientos-under-armour-vintage-negro-con-capucha-l": {
+  "CINTURA": "60 cm",
+  "LARGO": "55 cm",
+  "PECHO": "63 cm"
+ },
+ "cortavientos-vintage-azul-marino-con-capucha-talla-l": {
+  "CINTURA": "49 cm",
+  "PECHO": "54 cm"
+ },
  "falda-vaquera-trussardi-marron-cargo-talla-m": {
   "CINTURA": "43 cm",
   "ENTREPIERNA": "48 cm",
   "LARGO": "51 cm"
+ },
+ "forro-polar-the-north-face-blanco-con-capucha-mujer": {
+  "CINTURA": "48 cm",
+  "LARGO": "61 cm",
+  "PECHO": "48 cm"
+ },
+ "jersey-adidas-golf-gris-media-cremallera-talla-m": {
+  "CINTURA": "55 cm",
+  "LARGO": "63 cm",
+  "PECHO": "53 cm"
+ },
+ "jersey-chemise-lacoste-azul-marino-con-rayas-blancas": {
+  "CINTURA": "40 cm",
+  "LARGO": "65 cm",
+  "PECHO": "57 cm"
  },
  "jersey-gris-de-rayas-cuello-cremallera-talla-l": {
   "CINTURA": "52 cm",
@@ -237,6 +379,11 @@
   "CINTURA": "40 cm",
   "LARGO": "60 cm",
   "PECHO": "53 cm"
+ },
+ "jersey-tommy-hilfiger-vintage-rayas-moradas-cuello-pico": {
+  "CINTURA": "37 cm",
+  "LARGO": "56 cm",
+  "PECHO": "43 cm"
  },
  "levi-s-511-azul-oscuro": {
   "CINTURA": "44 cm",
@@ -255,6 +402,14 @@
  "pantalon-cargo-massimo-dutti-beige-talla-l": {
   "CINTURA": "44 cm",
   "LARGO": "105 cm"
+ },
+ "pantalon-chandal-adidas-vintage-negro-tres-rayas": {
+  "CINTURA": "33 cm",
+  "LARGO": "101 cm"
+ },
+ "pantalon-chandal-adidas-vintage-negro-tres-rayas-puno-elastico": {
+  "CINTURA": "38 cm",
+  "LARGO": "102 cm"
  },
  "pantalon-chino-dockers-beige-talla-m": {
   "CINTURA": "41 cm",
@@ -292,6 +447,19 @@
   "ENTREPIERNA": "24 cm",
   "LARGO": "90 cm"
  },
+ "pantalon-jogger-champion-vintage-gris-jaspeado-con-cinta-lateral": {
+  "CINTURA": "31 cm",
+  "LARGO": "96 cm"
+ },
+ "pantalon-jogger-guess-los-angeles-vintage-negro-con-franjas-doradas": {
+  "CINTURA": "30 cm",
+  "LARGO": "93 cm"
+ },
+ "pantalon-john-f-gee-crema-talla-46": {
+  "CINTURA": "36 cm",
+  "ENTREPIERNA": "23 cm",
+  "LARGO": "96 cm"
+ },
  "pantalon-massimo-dutti-gris-talla-38": {
   "CINTURA": "39 cm",
   "ENTREPIERNA": "22 cm",
@@ -307,32 +475,56 @@
   "ENTREPIERNA": "24 cm",
   "LARGO": "106 cm"
  },
- "pantalon-vaquero-verde-caqui-ancho-talla-38": {
-  "CINTURA": "34 cm",
-  "ENTREPIERNA": "28 cm",
-  "LARGO": "98 cm"
- },
  "polo-fred-perry-rosa-talla-s-de-mujer": {
   "CINTURA": "43 cm",
   "HOMBROS": "35 cm",
   "LARGO": "59 cm",
   "PECHO": "43 cm"
  },
- "sudadera-con-capucha-y-cremallera-puma-gris-talla-m-qkqp": {
-  "CINTURA": "43 cm",
-  "LARGO": "63 cm",
-  "PECHO": "50 cm"
+ "sudadera-adidas-originals-granate-con-capucha-y-trebol-dorado": {
+  "CINTURA": "44 cm",
+  "HOMBROS": "46 cm",
+  "LARGO": "62 cm",
+  "PECHO": "52 cm"
+ },
+ "sudadera-adidas-vintage-gris-cuello-pico-con-cordon": {
+  "CINTURA": "53 cm",
+  "LARGO": "65 cm",
+  "PECHO": "55 cm"
+ },
+ "sudadera-adidas-vintage-roja-media-cremallera-lasalle-soccer": {
+  "CINTURA": "50 cm",
+  "LARGO": "65 cm",
+  "PECHO": "53 cm"
  },
  "sudadera-nike-tech-fleece-infantil-negra": {
   "HOMBROS": "40 cm",
   "LARGO": "53 cm",
   "PECHO": "47 cm"
  },
+ "sudadera-nike-vintage-rosa-jaspeado-con-cremallera-y-capucha": {
+  "CINTURA": "44 cm",
+  "LARGO": "51 cm",
+  "PECHO": "50 cm"
+ },
+ "sudadera-pink-victoria-s-secret-azul-marino-franja-blanca": {
+  "CINTURA": "50 cm",
+  "HOMBROS": "56 cm",
+  "LARGO": "68 cm",
+  "PECHO": "52 cm"
+ },
  "sudadera-puma-negra-talla-m": {
   "CINTURA": "45 cm",
   "HOMBROS": "45 cm",
   "LARGO": "64 cm",
   "PECHO": "47 cm"
+ },
+ "sudadera-puma-vintage-negra-con-capucha-y-paneles-de-malla-s": {
+  "CINTURA": "46 cm"
+ },
+ "sudadera-puma-vintage-teja-con-capucha-y-cremallera": {
+  "CINTURA": "40 cm",
+  "PECHO": "50 cm"
  },
  "track-pant-adidas-azul-marino-talla-l": {
   "CINTURA": "43 cm",
@@ -374,6 +566,11 @@
   "ENTREPIERNA": "24 cm",
   "LARGO": "95 cm"
  },
+ "vaquero-bleifrei-vintage-gris-oscuro-tiro-alto-made-in-italy": {
+  "CINTURA": "36 cm",
+  "ENTREPIERNA": "32 cm",
+  "LARGO": "100 cm"
+ },
  "vaquero-blue-space-azul-oscuro-talla-44": {
   "CINTURA": "35 cm",
   "ENTREPIERNA": "25 cm",
@@ -388,6 +585,11 @@
   "CINTURA": "41 cm",
   "ENTREPIERNA": "26 cm",
   "LARGO": "115 cm"
+ },
+ "vaquero-cappopera-vintage-azul-bordado-floral-tiro-alto-made-in-italy-mujer": {
+  "CINTURA": "30 cm",
+  "ENTREPIERNA": "20 cm",
+  "LARGO": "100 cm"
  },
  "vaquero-cargo-vintage-dressing-ancho-azul-talla-m": {
   "CINTURA": "34 cm",
@@ -413,10 +615,20 @@
   "ENTREPIERNA": "25 cm",
   "LARGO": "99 cm"
  },
+ "vaquero-general-company-vintage-azul-claro-lavado-tiro-alto-corte-recto": {
+  "CINTURA": "32 cm",
+  "ENTREPIERNA": "26 cm",
+  "LARGO": "96 cm"
+ },
  "vaquero-gris-destenido-con-franja-lateral-azul-talla-46": {
   "CINTURA": "44 cm",
   "ENTREPIERNA": "27 cm",
   "LARGO": "98 cm"
+ },
+ "vaquero-gris-oscuro-con-violin-bordado-talla-s": {
+  "CINTURA": "38 cm",
+  "ENTREPIERNA": "26 cm",
+  "LARGO": "102 cm"
  },
  "vaquero-guess-brittney-skinny-verde-talla-28": {
   "CINTURA": "35 cm"
@@ -439,14 +651,26 @@
   "ENTREPIERNA": "24 cm",
   "LARGO": "103 cm"
  },
+ "vaquero-levi-s-501-azul-medio-vintage": {
+  "CINTURA": "44 cm"
+ },
+ "vaquero-levi-s-510-azul-claro-w32-l34": {
+  "CINTURA": "41 cm",
+  "LARGO": "111 cm"
+ },
  "vaquero-levi-s-560-hombre-corte-recto-lavado-medio": {
   "CINTURA": "31 cm",
   "ENTREPIERNA": "25 cm",
   "LARGO": "99 cm"
  },
- "vaquero-levi-s-azul-oscuro-raw-talla-w26": {
-  "CINTURA": "34 cm",
-  "LARGO": "98 cm"
+ "vaquero-levi-s-vintage-azul-talla-w26": {
+  "CINTURA": "35 cm",
+  "LARGO": "94 cm"
+ },
+ "vaquero-mavon-jeansline-blanco-con-perlas-talla-40": {
+  "CINTURA": "36 cm",
+  "ENTREPIERNA": "26 cm",
+  "LARGO": "104 cm"
  },
  "vaquero-negro-destenido-con-pestana-roja-talla-40": {
   "CINTURA": "35 cm",
@@ -471,6 +695,14 @@
   "CINTURA": "43 cm",
   "ENTREPIERNA": "28 cm",
   "LARGO": "105 cm"
+ },
+ "vaquero-quartermaster-indian-jeans-vintage-negro-talla-27": {
+  "LARGO": "109 cm"
+ },
+ "vaquero-rifle-azul-talla-w32-l34": {
+  "CINTURA": "34 cm",
+  "ENTREPIERNA": "27 cm",
+  "LARGO": "110 cm"
  },
  "vaquero-rifle-vintage-azul-claro-lavado": {
   "CINTURA": "30 cm",
@@ -500,6 +732,20 @@
   "CINTURA": "41 cm",
   "LARGO": "102 cm"
  },
+ "vaquero-trussardi-vintage-azul-claro-tiro-alto-con-logo-bordado-en-el-bolsillo": {
+  "CINTURA": "32 cm",
+  "ENTREPIERNA": "28 cm",
+  "LARGO": "100 cm"
+ },
+ "vaquero-uniform-vintage-rayado-azul-claro-y-beige-tiro-alto-con-cremalleras-en-e": {
+  "CINTURA": "33 cm",
+  "ENTREPIERNA": "24 cm",
+  "LARGO": "101 cm"
+ },
+ "vaquero-vintage-azul-indigo-oscuro-ancho-wide-corte-holgado": {
+  "CINTURA": "36 cm",
+  "LARGO": "99 cm"
+ },
  "vaquero-vintage-azul-wide-leg-talla-w30": {
   "CINTURA": "38 cm",
   "ENTREPIERNA": "24 cm",
@@ -524,9 +770,34 @@
   "CINTURA": "30 cm",
   "LARGO": "102 cm"
  },
+ "vaquero-vintage-gris-lavado-tiro-alto-con-pinzas-y-bordado-floral-en-los-bolsill": {
+  "CINTURA": "31 cm",
+  "ENTREPIERNA": "28 cm",
+  "LARGO": "90 cm"
+ },
  "vaquero-wrangler-azul-marino-talla-l": {
   "CINTURA": "46 cm",
   "ENTREPIERNA": "30 cm",
   "LARGO": "92 cm"
+ },
+ "vaqueros-azul-claro-de-tiro-alto-y-pernera-ancha": {
+  "CINTURA": "32 cm",
+  "LARGO": "90 cm"
+ },
+ "vaqueros-azul-lavado-efecto-nevado-talla-40": {
+  "CINTURA": "36 cm",
+  "LARGO": "102 cm"
+ },
+ "vaqueros-blancos-de-pernera-ancha-con-bordado-trasero": {
+  "CINTURA": "33 cm",
+  "LARGO": "92 cm"
+ },
+ "vaqueros-diesel-azul-oscuro-de-corte-recto-talla-26": {
+  "CINTURA": "30 cm",
+  "LARGO": "101 cm"
+ },
+ "vaqueros-freezer-azules-anchos-con-costuras-blancas-talla-31": {
+  "CINTURA": "39 cm",
+  "LARGO": "96 cm"
  }
 }
