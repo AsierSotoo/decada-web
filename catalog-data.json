@@ -2,18 +2,6 @@
  "hombre": [
   {
    "imgs": [
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797006022/inventario-pro/decada/rhk39bcxoxjvnpyryg1x.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797008721/inventario-pro/decada/az199kflo0zw5upe3w9n.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797011453/inventario-pro/decada/gpxwdd5whs1boxq07dxx.png"
-   ],
-   "meta": "TALLA L · MUY BUENO",
-   "name": "Cortavientos Tommy Hilfiger blanco con capucha y puños azul marino",
-   "price": "29,95 €",
-   "slug": "cortavientos-tommy-hilfiger-blanco-con-capucha-y-punos-azul-marino",
-   "condition": ""
-  },
-  {
-   "imgs": [
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796977303/inventario-pro/decada/x8tez3tdcovihqizcrhh.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796979918/inventario-pro/decada/na8chxy0ua5q4cehcs0o.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796987129/inventario-pro/decada/xk6pfurghwyooccoclie.png"
@@ -46,18 +34,6 @@
    "name": "Sudadera Adidas Originals granate con capucha y trébol dorado",
    "price": "24,95 €",
    "slug": "sudadera-adidas-originals-granate-con-capucha-y-trebol-dorado",
-   "condition": ""
-  },
-  {
-   "imgs": [
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796841814/inventario-pro/decada/m28u4idivrormzatskeq.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796841826/inventario-pro/decada/pcvqxwvlnpg9pr0xkimx.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796841838/inventario-pro/decada/aqdtyknxdmukkjt0dggu.png"
-   ],
-   "meta": "TALLA L · MUY BUENO",
-   "name": "Cortavientos Adidas Equipment granate tres rayas",
-   "price": "34,95 €",
-   "slug": "cortavientos-adidas-equipment-granate-tres-rayas",
    "condition": ""
   },
   {
