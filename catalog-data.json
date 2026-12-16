@@ -2,6 +2,18 @@
  "hombre": [
   {
    "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796997920/inventario-pro/decada/rfeiindeertli4862syc.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797000625/inventario-pro/decada/h1pfaoyasuq9nxf9s050.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797003330/inventario-pro/decada/a2ov6fymjwsh1fzfzqkw.png"
+   ],
+   "meta": "TALLA L · MUY BUENO",
+   "name": "Cortavientos Adidas blanco con capucha y rayas grises L",
+   "price": "24,95 €",
+   "slug": "cortavientos-adidas-blanco-con-capucha-y-rayas-grises-l",
+   "condition": ""
+  },
+  {
+   "imgs": [
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796977303/inventario-pro/decada/x8tez3tdcovihqizcrhh.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796979918/inventario-pro/decada/na8chxy0ua5q4cehcs0o.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796987129/inventario-pro/decada/xk6pfurghwyooccoclie.png"
@@ -2204,6 +2216,30 @@
   }
  ],
  "ninos": [
+  {
+   "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797034156/inventario-pro/decada/in3nrd7sgbhzr8aynhyp.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797034159/inventario-pro/decada/nep6vxzrccvdpdpogira.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797034162/inventario-pro/decada/o7dqc2opql0kanipzpad.png"
+   ],
+   "meta": "TALLA L · MUY BUENO",
+   "name": "Forro polar The North Face Denali blanco y gris niña L",
+   "price": "59,95 €",
+   "slug": "forro-polar-the-north-face-denali-blanco-y-gris-nina-l",
+   "condition": ""
+  },
+  {
+   "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797014185/inventario-pro/decada/fzfnwxsytdotpwishpla.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797019520/inventario-pro/decada/p5olvehy8uxgbw26wnyz.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797022278/inventario-pro/decada/myvlqxmrx9x3zhctilpy.png"
+   ],
+   "meta": "TALLA XL (18) · MUY BUENO",
+   "name": "Forro polar The North Face verde menta niña XL (18)",
+   "price": "22,95 €",
+   "slug": "forro-polar-the-north-face-verde-menta-nina-xl-18",
+   "condition": ""
+  },
   {
    "imgs": [
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1788953460/inventario-pro/decada/tzgn6v5ptt3vfscim1t4.jpg",
