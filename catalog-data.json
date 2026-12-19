@@ -1709,18 +1709,6 @@
   },
   {
    "imgs": [
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796817483/inventario-pro/decada-rescate/l4t4-30-4.jpg",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796820048/inventario-pro/decada-rescate/l4t6-68-5.jpg",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796817484/inventario-pro/decada-rescate/l4t4-30-6.jpg"
-   ],
-   "meta": "TALLA W28/L30 · MUY BUENO",
-   "name": "Vaquero Rifle vintage azul claro lavado W28 L30",
-   "price": "19,95 €",
-   "slug": "vaquero-rifle-vintage-azul-claro-lavado",
-   "condition": ""
-  },
-  {
-   "imgs": [
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796810456/inventario-pro/decada-rescate/l4t3-3-1.jpg",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796810457/inventario-pro/decada-rescate/l4t3-3-2.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796819874/inventario-pro/decada-rescate/l4t6-15-3.png"
@@ -2053,18 +2041,6 @@
    "name": "Vaquero American style ancho azul claro, talla M",
    "price": "20,00 €",
    "slug": "vaquero-american-style-ancho-azul-claro-talla-m",
-   "condition": ""
-  },
-  {
-   "imgs": [
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797284824/inventario-pro/decada/vqg2ljsed3ry5yyjqxb0.jpg",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797284824/inventario-pro/decada/ugo8bbjqr9pgstarxdll.jpg",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797284824/inventario-pro/decada/j6qjcqmnyfyejsy4xbie.jpg"
-   ],
-   "meta": "TALLA M · MUY BUENO",
-   "name": "Vaquero cargo Vintage Dressing ancho azul, talla M",
-   "price": "20,00 €",
-   "slug": "vaquero-cargo-vintage-dressing-ancho-azul-talla-m",
    "condition": ""
   },
   {
