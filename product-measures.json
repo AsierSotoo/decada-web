@@ -353,6 +353,12 @@
   "LARGO": "62 cm",
   "PECHO": "48 cm"
  },
+ "gabardina-d-g-roja-con-capucha-y-forro-de-cuadros": {
+  "PECHO": "42 cm"
+ },
+ "jersey-adidas-azul-celeste-cuello-de-pico-con-vivos-blancos": {
+  "PECHO": "52 cm"
+ },
  "jersey-adidas-golf-gris-media-cremallera-talla-m": {
   "CINTURA": "55 cm",
   "LARGO": "63 cm",
@@ -399,10 +405,6 @@
  "pantalon-chandal-adidas-vintage-negro-tres-rayas": {
   "CINTURA": "33 cm",
   "LARGO": "101 cm"
- },
- "pantalon-chandal-adidas-vintage-negro-tres-rayas-puno-elastico": {
-  "CINTURA": "38 cm",
-  "LARGO": "102 cm"
  },
  "pantalon-chino-dockers-beige-talla-m": {
   "CINTURA": "41 cm",
@@ -474,11 +476,9 @@
   "LARGO": "59 cm",
   "PECHO": "43 cm"
  },
- "sudadera-adidas-originals-granate-con-capucha-y-trebol-dorado": {
-  "CINTURA": "44 cm",
-  "HOMBROS": "46 cm",
-  "LARGO": "62 cm",
-  "PECHO": "52 cm"
+ "sudadera-adidas-originals-roja-con-capucha-y-trebol-multicolor": {
+  "LARGO": "63 cm",
+  "PECHO": "51 cm"
  },
  "sudadera-adidas-vintage-gris-cuello-pico-con-cordon": {
   "CINTURA": "53 cm",

@@ -2,6 +2,42 @@
  "hombre": [
   {
    "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102452/inventario-pro/decada/xih6kknqqhpyllkfpy3y.jpg",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102452/inventario-pro/decada/hwqwvg2okwhhh6np042c.jpg",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102452/inventario-pro/decada/qr12e61emjikqv9kmqbe.jpg"
+   ],
+   "meta": "TALLA S · MUY BUENO",
+   "name": "Sudadera GAP azul marino con capucha, cremallera y logo bordado",
+   "price": "22,95 €",
+   "slug": "sudadera-gap-azul-marino-con-capucha-cremallera-y-logo-bordado",
+   "condition": ""
+  },
+  {
+   "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102618/inventario-pro/decada/goyjtnst9hnrrl30vrou.jpg",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102618/inventario-pro/decada/vbxw0kcuugkte2uqysxv.jpg",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102618/inventario-pro/decada/z3coekjpodf6ij8vgflf.jpg"
+   ],
+   "meta": "TALLA M · MUY BUENO",
+   "name": "Sudadera Adidas Originals roja con capucha y trébol multicolor",
+   "price": "27,95 €",
+   "slug": "sudadera-adidas-originals-roja-con-capucha-y-trebol-multicolor",
+   "condition": ""
+  },
+  {
+   "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797034340/inventario-pro/decada/ewxrhmjw36jdrl2t8cjw.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797079282/inventario-pro/decada/km6v5k9jfr2czuyfoftp.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797085303/inventario-pro/decada/zcfn2725nbl8iek8qysj.png"
+   ],
+   "meta": "TALLA M · MUY BUENO",
+   "name": "Jersey Adidas azul celeste cuello de pico con vivos blancos",
+   "price": "34,95 €",
+   "slug": "jersey-adidas-azul-celeste-cuello-de-pico-con-vivos-blancos",
+   "condition": ""
+  },
+  {
+   "imgs": [
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796977303/inventario-pro/decada/x8tez3tdcovihqizcrhh.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796979918/inventario-pro/decada/na8chxy0ua5q4cehcs0o.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796987129/inventario-pro/decada/xk6pfurghwyooccoclie.png"
@@ -22,18 +58,6 @@
    "name": "Jersey Chemise Lacoste azul marino con rayas blancas",
    "price": "34,95 €",
    "slug": "jersey-chemise-lacoste-azul-marino-con-rayas-blancas",
-   "condition": ""
-  },
-  {
-   "imgs": [
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796848852/inventario-pro/decada/yqln1jnxblbcf7kki4lv.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796848864/inventario-pro/decada/u2aq6chtupihljuispnp.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796841917/inventario-pro/decada/pcji4ptrr7nkjjoupbli.png"
-   ],
-   "meta": "TALLA M · MUY BUENO",
-   "name": "Sudadera Adidas Originals granate con capucha y trébol dorado",
-   "price": "24,95 €",
-   "slug": "sudadera-adidas-originals-granate-con-capucha-y-trebol-dorado",
    "condition": ""
   },
   {
@@ -1421,6 +1445,18 @@
  "mujer": [
   {
    "imgs": [
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797034410/inventario-pro/decada/iwbtxzpwrhlfjllb6j0n.png",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102137/inventario-pro/decada/uvbm4z6fuptyaml6fmhp.jpg",
+    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1797102137/inventario-pro/decada/wi8u3a5onwktfghv4ulo.jpg"
+   ],
+   "meta": "TALLA M · MUY BUENO",
+   "name": "Gabardina D&G roja con capucha y forro de cuadros",
+   "price": "89,95 €",
+   "slug": "gabardina-d-g-roja-con-capucha-y-forro-de-cuadros",
+   "condition": ""
+  },
+  {
+   "imgs": [
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796841948/inventario-pro/decada/abpuiqt76rzanlxasfmx.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796848901/inventario-pro/decada/onwmrjwuyjiqt1yjkkr6.png",
     "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796841956/inventario-pro/decada/gzmizyitpa5vebdpwdbn.png"
@@ -1501,18 +1537,6 @@
    "name": "Chubasquero Adidas vintage rojo",
    "price": "16,95 €",
    "slug": "chubasquero-adidas-vintage-rojo",
-   "condition": ""
-  },
-  {
-   "imgs": [
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796729604/inventario-pro/decada-rescate/chandal-adidas-punos-1.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796729607/inventario-pro/decada-rescate/chandal-adidas-punos-2.png",
-    "https://res.cloudinary.com/dhw3qjhlb/image/upload/v1796729606/inventario-pro/decada-rescate/chandal-adidas-punos-3.png"
-   ],
-   "meta": "TALLA S · MUY BUENO",
-   "name": "Pantalon chandal Adidas vintage negro tres rayas puño elastico",
-   "price": "19,95 €",
-   "slug": "pantalon-chandal-adidas-vintage-negro-tres-rayas-puno-elastico",
    "condition": ""
   },
   {
